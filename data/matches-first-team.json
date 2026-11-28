@@ -1,18 +1,19 @@
 {
-  "updated": "2026-11-28T21:32:12Z",
+  "updated": "2026-11-28T21:33:12Z",
   "team": "Cardiff Allstars FC",
   "division": "Cardiff & District Div 1 26/27",
   "live": null,
   "next_match": {
-    "date": "12.12.2026",
+    "date": "28.11.2026",
     "time": "14:00",
-    "home": "Splott Albion Mens 2nd",
+    "home": "Grange Albion FC Reserves",
     "away": "Cardiff Allstars FC",
-    "venue": "Splott Park",
-    "competition": "Cardiff & District League - Div One 26/27",
+    "our_team": "Cardiff Allstars FC",
+    "venue": "Coronation Park",
     "home_score": null,
     "away_score": null,
-    "status": "SCHEDULED"
+    "is_postponed": true,
+    "status": "POSTPONED"
   },
   "last_result": {
     "date": "21.11.2026",
