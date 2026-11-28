@@ -1,19 +1,18 @@
 {
-  "updated": "2026-11-28T21:31:12Z",
+  "updated": "2026-11-28T21:31:20Z",
   "team": "Cardiff Allstars FC Reserves",
   "division": "Cardiff & District Div 2 26/27",
   "live": null,
   "next_match": {
-    "date": "28.11.2026",
+    "date": "05.12.2026",
     "time": "14:00",
-    "home": "Cardiff Allstars FC Reserves",
-    "away": "Llanrumney Athletic Reserves",
-    "our_team": "Cardiff Allstars FC Reserves",
-    "venue": "St Mellons",
+    "home": "Canton Rangers FC Reserves",
+    "away": "Cardiff Allstars FC Reserves",
+    "venue": "Trelai Park",
+    "competition": "Cardiff & District League - Div Two 26/27",
     "home_score": null,
     "away_score": null,
-    "is_postponed": true,
-    "status": "POSTPONED"
+    "status": "SCHEDULED"
   },
   "last_result": {
     "date": "14.11.2026",

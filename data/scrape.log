@@ -1,9 +1,9 @@
 
 [Step 1] Scraping upcoming / live matches...
-  Totals: 1 live, 6 upcoming
+  Totals: 0 live, 7 upcoming
 
 [Step 2] Scraping previous results...
-  Found 38 previous results
+  Found 39 previous results
 
 [Step 3] Writing team files...
   [Cardiff Allstars Under 9s]
@@ -15,8 +15,8 @@
     Last:   Llanrumney United Juniors FC U12 Blue 2–8 Cardiff Allstars FC U12 (6 goals)
     Written → matches-under-12s.json
   [Cardiff Allstars Under 16s]
-    Next:   none
-    Last:   Cardiff Allstars FC U16 3–2 Pentyrch Rangers U16 (3 goals)
+    Next:   AFC Whitchurch U16 Blue vs Cardiff Allstars FC U16 on 12.12.2026 @ 11:00 (Caedelyn)
+    Last:   Llanishen FC U16 2–0 Cardiff Allstars FC U16 (0 goals)
     Written → matches-under-16s.json
   [Cardiff Allstars FC]
     Next:   Splott Albion Mens 2nd vs Cardiff Allstars FC on 12.12.2026 @ 14:00 (Splott Park)
