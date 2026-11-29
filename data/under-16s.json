@@ -1,23 +1,35 @@
 {
-  "updated": "2026-11-28T02:26:32Z",
+  "updated": "2026-11-29T00:59:38Z",
   "division": "Cardiff & District Under 16s",
   "team": "Cardiff Allstars Under 16s",
   "source": "https://comet.faw.cymru/resources/jsf/competition/index.xhtml?id=107459637",
   "table": [
     {
       "pos": 1,
-      "team": "Cardiff Allstars FC U16",
-      "mp": 6,
+      "team": "Llanishen FC U16",
+      "mp": 8,
       "w": 5,
-      "d": 1,
-      "l": 0,
-      "gf": 16,
-      "ga": 9,
-      "gd": 7,
-      "pts": 16
+      "d": 2,
+      "l": 1,
+      "gf": 28,
+      "ga": 26,
+      "gd": 2,
+      "pts": 17
     },
     {
       "pos": 2,
+      "team": "Cardiff Allstars FC U16",
+      "mp": 7,
+      "w": 5,
+      "d": 1,
+      "l": 1,
+      "gf": 16,
+      "ga": 11,
+      "gd": 5,
+      "pts": 16
+    },
+    {
+      "pos": 3,
       "team": "Caerau Ely C FC U16 Red",
       "mp": 6,
       "w": 4,
@@ -26,18 +38,6 @@
       "gf": 30,
       "ga": 22,
       "gd": 8,
-      "pts": 14
-    },
-    {
-      "pos": 3,
-      "team": "Llanishen FC U16",
-      "mp": 7,
-      "w": 4,
-      "d": 2,
-      "l": 1,
-      "gf": 26,
-      "ga": 26,
-      "gd": 0,
       "pts": 14
     },
     {

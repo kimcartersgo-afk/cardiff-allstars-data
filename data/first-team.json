@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T02:26:37Z",
+  "updated": "2026-11-29T00:59:43Z",
   "division": "Cardiff & District First Team",
   "team": "Cardiff Allstars FC",
   "source": "https://comet.faw.cymru/resources/jsf/competition/index.xhtml?id=107459586",
@@ -54,27 +54,27 @@
     },
     {
       "pos": 5,
-      "team": "Llanrumney Athletic",
-      "mp": 8,
-      "w": 4,
-      "d": 2,
-      "l": 2,
-      "gf": 34,
-      "ga": 20,
-      "gd": 14,
-      "pts": 14
+      "team": "Cardiff Academicals FC",
+      "mp": 11,
+      "w": 5,
+      "d": 0,
+      "l": 6,
+      "gf": 25,
+      "ga": 30,
+      "gd": -5,
+      "pts": 15
     },
     {
       "pos": 6,
-      "team": "Cardiff Academicals FC",
-      "mp": 10,
+      "team": "Llanrumney Athletic",
+      "mp": 9,
       "w": 4,
-      "d": 0,
-      "l": 6,
-      "gf": 22,
-      "ga": 29,
-      "gd": -7,
-      "pts": 12
+      "d": 2,
+      "l": 3,
+      "gf": 35,
+      "ga": 23,
+      "gd": 12,
+      "pts": 14
     },
     {
       "pos": 7,
