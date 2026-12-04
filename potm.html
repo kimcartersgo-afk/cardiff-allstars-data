@@ -146,6 +146,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 20%;
     }
 
     .player-name {
@@ -254,7 +255,7 @@
 
   <div class="header">
     <img src="https://cardiffallstarsfc.com/wp-content/uploads/go-x/u/05dd8123-06b9-43b8-ba93-02586a6650ec/image.png" alt="Cardiff Allstars FC Badge" class="club-badge">
-    <div class="header-title">Cardiff Allstars October Player Of The Month</div>
+    <div class="header-title">Cardiff Allstars November Player Of The Month</div>
   </div>
 
   <!-- Google Forms Backend (Unlimited free responses) -->
@@ -264,52 +265,52 @@
       <label>🏆 Select your Player of the Month:</label>
       <div class="player-list">
         
-        <!-- Abigail -->
+        <!-- Florence -->
         <label class="player-option">
-          <input type="radio" name="entry.2018381042" value="Abigail (Under 9s)" required>
+          <input type="radio" name="entry.2018381042" value="Florence (Under 9s)" required>
           <div class="player-card">
-            <div class="player-avatar"><img src="images/potm/2026-11/abigail.jpg" alt="Abigail"></div>
-            <div class="player-name">Abigail</div>
+            <div class="player-avatar"><img src="images/potm/2026-12/florence.jpg" alt="Florence"></div>
+            <div class="player-name">Florence</div>
             <div class="player-pos">Under 9's</div>
           </div>
         </label>
 
-        <!-- Caiden Sinclair -->
+        <!-- Moez Abdelgadir -->
         <label class="player-option">
-          <input type="radio" name="entry.2018381042" value="Caiden Sinclair (Under 12s)">
+          <input type="radio" name="entry.2018381042" value="Moez Abdelgadir (Under 12s)">
           <div class="player-card">
-            <div class="player-avatar"><img src="images/potm/2026-11/caiden_sinclair.jpg" alt="Caiden Sinclair"></div>
-            <div class="player-name">Caiden Sinclair</div>
+            <div class="player-avatar"><img src="images/potm/2026-12/moez_abdelgadir.jpg" alt="Moez Abdelgadir"></div>
+            <div class="player-name">Moez Abdelgadir</div>
             <div class="player-pos">Under 12's</div>
           </div>
         </label>
 
-        <!-- Kian Gilbertson -->
+        <!-- Rocco Lowery -->
         <label class="player-option">
-          <input type="radio" name="entry.2018381042" value="Kian Gilbertson (Under 16s)">
+          <input type="radio" name="entry.2018381042" value="Rocco Lowery (Under 16s)">
           <div class="player-card">
-            <div class="player-avatar"><img src="images/potm/2026-11/kian_gilbertson.jpg" alt="Kian Gilbertson"></div>
-            <div class="player-name">Kian Gilbertson</div>
+            <div class="player-avatar"><img src="images/potm/2026-12/rocco_lowery.jpg" alt="Rocco Lowery"></div>
+            <div class="player-name">Rocco Lowery</div>
             <div class="player-pos">Under 16's</div>
           </div>
         </label>
 
-        <!-- Zach Stephens -->
+        <!-- Ellis Taylor -->
         <label class="player-option">
-          <input type="radio" name="entry.2018381042" value="Zach Stephens (First Team)">
+          <input type="radio" name="entry.2018381042" value="Ellis Taylor (First Team)">
           <div class="player-card">
-            <div class="player-avatar"><img src="images/potm/2026-11/zach_stephens.jpg" alt="Zach Stephens"></div>
-            <div class="player-name">Zach Stephens</div>
+            <div class="player-avatar"><img src="images/potm/2026-12/ellis_taylor.jpg" alt="Ellis Taylor"></div>
+            <div class="player-name">Ellis Taylor</div>
             <div class="player-pos">First Team</div>
           </div>
         </label>
 
-        <!-- Jay Machachini -->
+        <!-- Jaden Wilkins -->
         <label class="player-option">
-          <input type="radio" name="entry.2018381042" value="Jay Machachini (Reserves)">
+          <input type="radio" name="entry.2018381042" value="Jaden Wilkins (Reserves)">
           <div class="player-card">
-            <div class="player-avatar"><img src="images/potm/2026-11/jay_machachini.jpg" alt="Jay Machachini"></div>
-            <div class="player-name">Jay Machachini</div>
+            <div class="player-avatar"><img src="images/potm/2026-12/jaden_wilkins.png" alt="Jaden Wilkins"></div>
+            <div class="player-name">Jaden Wilkins</div>
             <div class="player-pos">Reserves</div>
           </div>
         </label>
@@ -339,19 +340,15 @@
   const statusMsg = document.getElementById('status-msg');
   const submitBtn = form.querySelector('.btn-submit');
 
-  // Check timing (Opens 7th at 00:01, Closes 15th at 23:59)
+  // Check timing (Open immediately through 12th December 2026 at 23:59)
   const now = new Date();
-  const HAS_VOTED_KEY = 'cardiff_allstars_potm_voted_' + now.getFullYear() + '_' + (now.getMonth() + 1);
-  const date = now.getDate();
-  const hours = now.getHours();
-  const minutes = now.getMinutes();
-  
-  const isBeforeOpen = (date < 7) || (date === 7 && hours === 0 && minutes === 0);
-  const isAfterClose = (date > 15);
+  const HAS_VOTED_KEY = 'cardiff_allstars_potm_voted_2026_12';
+  const closeTime = new Date(2026, 11, 12, 23, 59, 59);
+  const isAfterClose = now > closeTime;
 
-  if (isBeforeOpen || isAfterClose) {
+  if (isAfterClose) {
     form.style.display = 'none';
-    statusMsg.innerHTML = "Votes are in for October, the winner is Abigail for the Under 9's!<br>Check back on the 7th December for Novembers Nominees.";
+    statusMsg.textContent = 'Voting for this month has closed. Results will be announced shortly.';
     statusMsg.style.display = 'block';
   } else if (localStorage.getItem(HAS_VOTED_KEY)) {
     // Check if they already voted
