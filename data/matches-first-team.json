@@ -1,46 +1,8 @@
 {
-  "updated": "2026-12-05T09:31:14Z",
+  "updated": "2026-12-23T09:33:27Z",
   "team": "Cardiff Allstars FC",
   "division": "Cardiff & District Div 1 26/27",
   "live": null,
-  "next_match": {
-    "date": "12.12.2026",
-    "time": "14:00",
-    "home": "Splott Albion Mens 2nd",
-    "away": "Cardiff Allstars FC",
-    "venue": "Splott Park",
-    "competition": "Cardiff & District League - Div One 26/27",
-    "home_score": null,
-    "away_score": null,
-    "status": "SCHEDULED"
-  },
-  "last_result": {
-    "date": "21.11.2026",
-    "time": "14:00",
-    "home": "Cardiff Allstars FC",
-    "away": "Cardiff Academicals FC",
-    "venue": "Cardiff University Sports Fields",
-    "competition": "Cardiff & District League - Div One 26/27",
-    "home_score": 4,
-    "away_score": 0,
-    "status": "PLAYED",
-    "goals": [
-      {
-        "player": "Matt Oliver",
-        "minute": 24
-      },
-      {
-        "player": "Jay Gilbertson",
-        "minute": 50
-      },
-      {
-        "player": "Lathem Miller",
-        "minute": 50
-      },
-      {
-        "player": "Chezney",
-        "minute": 60
-      }
-    ]
-  }
+  "next_match": null,
+  "last_result": null
 }

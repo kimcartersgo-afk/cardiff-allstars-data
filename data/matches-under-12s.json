@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-05T09:31:14Z",
+  "updated": "2026-12-23T09:33:27Z",
   "team": "Cardiff Allstars Under 12s",
   "division": "Cardiff & District U12 Division 26/27",
   "live": null,
   "next_match": null,
-  "last_result": {
-    "date": "14.11.2026",
-    "time": "11:00",
-    "home": "Llanrumney United Juniors FC U12 Blue",
-    "away": "Cardiff Allstars FC U12",
-    "venue": "The Jamie Burley Group Stadium",
-    "competition": "Cardiff & District U12 Division  E - 26/27",
-    "home_score": 2,
-    "away_score": 8,
-    "status": "PLAYED",
-    "goals": [
-      {
-        "player": "Harrison James Robert Oakley",
-        "minute": 10
-      },
-      {
-        "player": "Harrison James Robert Oakley",
-        "minute": 37
-      },
-      {
-        "player": "Nico Wayne Darmanin",
-        "minute": 18
-      },
-      {
-        "player": "Wonderful Okunrotifa",
-        "minute": 26
-      },
-      {
-        "player": "Wonderful Okunrotifa",
-        "minute": 29
-      },
-      {
-        "player": "Wonderful Okunrotifa",
-        "minute": 56
-      }
-    ]
-  }
+  "last_result": null
 }
