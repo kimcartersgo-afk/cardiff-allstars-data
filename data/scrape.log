@@ -1,30 +1,3 @@
 
 [Step 1] Scraping upcoming / live matches...
-  WARNING: No rows found
-  Totals: 0 live, 0 upcoming
-
-[Step 2] Scraping previous results...
-  WARNING: Could not find 'My previous matches' button
-  Found 0 previous results
-
-[Step 3] Writing team files...
-  [Cardiff Allstars Under 9s]
-    Next:   none
-    Last:   none (no results yet this season)
-    Written → matches-under-9s.json
-  [Cardiff Allstars Under 12s]
-    Next:   none
-    Last:   none (no results yet this season)
-    Written → matches-under-12s.json
-  [Cardiff Allstars Under 16s]
-    Next:   none
-    Last:   none (no results yet this season)
-    Written → matches-under-16s.json
-  [Cardiff Allstars FC]
-    Next:   none
-    Last:   none (no results yet this season)
-    Written → matches-first-team.json
-  [Cardiff Allstars FC Reserves]
-    Next:   none
-    Last:   none (no results yet this season)
-    Written → matches-reserves.json
+  ERROR: Session expired.
